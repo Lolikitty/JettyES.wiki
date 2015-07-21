@@ -4,7 +4,7 @@ Jetty ES
 
 [Jetty ES 安裝]()
 
-[Jetty ES 檔案 & 資料夾 結構：清楚每個檔案的用途]()
+[Jetty ES 結構：每個檔案的用途]()
 
 [Jetty ES 配置：設定 Config]()
 
