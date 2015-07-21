@@ -1,6 +1,6 @@
 Jetty ES
 
-[Jetty ES 簡介：什麼是 Jetty ES ? 它可以為我做什麼?](http://)
+[Jetty ES 簡介：什麼是 Jetty ES ? 它可以為我做什麼?]()
 
 Jetty ES 安裝
 
